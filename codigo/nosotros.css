@@ -1,0 +1,262 @@
+@charset "utf-8";
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html {
+font-size: 20px;
+font-family: Arial, sans-serif;
+color: #000000;
+}
+
+#contenedor {
+width: 100%;
+min-height: 900px;
+background-color: #FFFFFF;
+}
+
+#contenedor header {
+top: 0;
+left: 0;
+width: 100%;
+height: 80px;
+background-color: #050761;
+z-index: 1000;
+
+display: flex;
+align-items: center;       
+justify-content: space-between; 
+padding: 0 50px;            
+}
+
+#logo {
+
+width: 200px;
+height: 115px;
+background-image: url("../imagenes/logo-04.png");
+background-repeat: no-repeat;
+background-position: center;
+background-size: contain;
+}
+
+#contenedor header nav {
+display: flex;
+}
+
+.menu {
+display: flex;
+list-style: none;
+gap: 60px;
+}
+
+.menu li a {
+color: #EDE8D0;
+text-decoration: none;
+font-size: 20px;
+font-weight: 500;
+letter-spacing: 1px;
+transition: color 0.3s ease;
+}
+
+.menu li a:hover {
+color: #ffffff;
+}
+
+#contenedor footer {
+font-family:"Times New Roman";
+font-size: 17px;
+background: #050761;
+color: #EDE8D0;
+text-align: center;
+padding: 20px;
+}
+
+.nosotros {
+position: relative;
+width: 100%;
+height: 100vh;
+overflow: hidden;
+}
+
+.nosotros video {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.nosotros {
+position: relative;
+}
+
+.nosotros .texto {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%); 
+text-align: center;
+color: #FFFFFF;
+z-index: 2;
+width: 80%;  
+}
+
+.nosotros .texto h2 {
+font-size: 2em;  
+font-weight: 700;
+margin-bottom: 20px;
+}
+
+.nosotros .texto p {
+font-size: 1em;
+line-height: 1.5;
+max-width: 900px;
+margin: 0 auto; 
+margin-bottom: 15px;
+}
+
+.historia {
+width: 100%;
+padding: 80px 20px;
+text-align: center;
+}
+
+.historia h2 {
+font-size: 2.3rem;
+font-weight: 700;
+color: #050761;
+margin-bottom: 15px;
+}
+
+.historia .linea {
+width: 60px;
+height: 2px;
+background-color: #050761;
+margin: 0 auto 35px auto;
+}
+
+.historia p {
+max-width: 900px;
+margin: 0 auto 20px auto;
+font-size: 1.15rem;
+line-height: 1.7;
+color: #050761;
+}
+
+.tostado {
+color: #050761;
+width: 100%;
+padding: 60px 0;
+display: flex;
+justify-content: center;
+}
+
+.contenedor-tostado {
+width: 85%;
+max-width: 1300px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 50px;
+}
+
+.contenedor-tostado .imagen img {
+width: 100%;
+object-fit: cover;
+margin-left: 10px;
+}
+
+.contenedor-tostado .imagen {
+flex: 1;
+}
+
+.contenedor-tostado .texto {
+ flex: 1;
+ text-align: center;
+}
+
+.contenedor-tostado .texto h2 {
+ font-size: 2.5em;
+ font-weight: 700;
+ margin-bottom: 10px;
+}
+
+.contenedor-tostado .texto .linea {
+width: 80px;
+height: 2px;
+background: #ccc;
+margin: 0 auto 20px auto;
+}
+
+.contenedor-tostado .texto p {
+color: #050761;
+font-size: 1.2em;
+line-height: 1.7;
+}
+
+.envio {
+width: 85%;
+margin: 0 auto;
+border-radius: 15px;
+height: 420px;
+background-image: url("../imagenes/patron iconos.jpg");
+background-position: center;
+position: relative;
+overflow: hidden;
+margin-bottom: 50px;
+background-size: 1920px;
+}
+
+.envio:before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;  
+}
+
+.envio-contenido {
+position: relative;
+z-index: 2;
+color: #fff;
+text-align: center;
+top: 50%;
+transform: translateY(-50%);
+padding: 0 40px;
+}
+
+.envio-contenido h2 {
+color: #000000;
+font-size: 2.8em;
+font-weight: 700;
+margin-bottom: 15px;
+}
+
+.envio-contenido p {
+color: #000000;
+font-size: 1.3em;
+line-height: 1.7;
+max-width: 900px;
+margin: 0 auto;
+}
+
+.video-container {
+position: relative;
+width: 100%;
+height: 0;
+padding-bottom: 56.25%; 
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
